@@ -17,3 +17,15 @@ The following can be run to tag a build, where ```simple``` is the given tag
 ```
 docker tag flask_bootstrap flask_bootstrap:simple
 ```
+
+### Tagging a build for AWS ECR
+You must tag the build using the ECR repo URI, you can apply an additional version if needed, eg
+```
+docker tag flask_bootstrap 222866594907.dkr.ecr.us-east-1.amazonaws.com/flask-bootstrap:simple
+```
+
+### Pushing a build to AWS ECR
+You the full AWS URI tag you created above
+```
+docker push 222866594907.dkr.ecr.us-east-1.amazonaws.com/flask-bootstrap:simple
+```
