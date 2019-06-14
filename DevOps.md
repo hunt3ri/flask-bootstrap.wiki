@@ -16,7 +16,7 @@ App will be running at [http://localhost:8080/](http://localhost:8080/)
 ### Tagging a build
 The following can be run to tag a build, where ```simple``` is the given tag
 ```
-docker tag flask_bootstrap flask_bootstrap:simple
+docker tag flask-bootstrap flask-bootstrap:simple
 ```
 
 ### Tagging a build for AWS ECR
