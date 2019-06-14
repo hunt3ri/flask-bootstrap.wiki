@@ -11,6 +11,7 @@ The docker container can be built and run manually like so:
 docker build -t flask-bootstrap .
 docker run -d -p 8080:8000 flask-bootstrap
 ```
+App will be running at [http://localhost:8080/](http://localhost:8080/)
 
 ### Tagging a build
 The following can be run to tag a build, where ```simple``` is the given tag
